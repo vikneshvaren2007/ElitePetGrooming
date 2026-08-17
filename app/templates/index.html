@@ -1,0 +1,1433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="../static/img/appLogo/eliteFavIcon.png" type="image/x-icon">
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS & JS -->
+    <link rel="stylesheet" href="../static/vendor/bootstrap/css/bootstrap.min.css">
+    <script src="../static/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- Theme CSS -->
+    <link rel="stylesheet" href="../static/css/appTheme/variable.css">
+    <!-- Swiper css links -->
+    <link rel="stylesheet" href="../static/vendor/swiper/swiper-bundle.min.css" />
+    <!-- Aos css -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+    <!-- Fontawesome Links -->
+    <link rel="stylesheet" href="../static/vendor/fontAwesome/css/all.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../static/css/landingPage/style.css">
+
+    <!-- iziToast -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/izitoast/dist/css/iziToast.min.css">
+    <!-- iziModal -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/izimodal/css/iziModal.min.css">
+
+    <!-- Tour Plugin -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intro.js/minified/introjs.min.css">
+
+</head>
+
+<body>
+    <header class="appHeader">
+        <nav class="appNavBar container-fluid d-flex align-items-center justify-content-between">
+            <!-- LOGO  -->
+            <a href="/" class="  text-decoration-none logoWrapper">
+                <img src="../static/img/appLogo/appLogo.png" alt="Logo" class="appNavLogo">
+            </a>
+            <!-- DESKTOP NAV -->
+            <ul class="navLinks mainNav  align-items-center  m-0 list-unstyled d-none d-md-flex px-4">
+
+                <li>
+                    <a href="/index" class="nav-link navMenu text-primary active">
+                        Home
+                    </a>
+                </li>
+                <li>
+                    <a href="/services" class="nav-link navMenu ">
+                        Services
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/contactUs" class="nav-link navMenu ">
+                        Contact Us
+                    </a>
+                </li>
+            </ul>
+            <!-- Mobile an Tab Off canvas Icon -->
+            <i class="fa-sharp fa-solid fa-bars-staggered fs-4  text-primary cursorPointer d-md-none"
+                data-bs-toggle="offcanvas" data-bs-target="#mobileNav"></i>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="indexHero">
+            <div class="d-flex justify-content-between align-items-center indexHeroTextTop">
+                <div class="indexHeroText align-items-center">
+                    <img src="../static/img/backgroundImages/indexPage/whiteHand.png" alt="petHandImage"
+                        class="indexLeftHand" height="50">
+                    <h1 class="text-primary">
+                        Gentle Care <br> for Your Furry <br> Best Friend.
+                    </h1>
+                    <div class="indexHeroContent mt-5">
+                        <img src="/static/img/backgroundImages/indexPage/handLeft.png" class="bgHand" alt="Left Image">
+
+                        <p class="text-white">
+                            Loving care and expert grooming to keep your pets fresh, healthy, comfortable, and looking
+                            their best.
+                        </p>
+                    </div>
+                    <button class="text-white indexOrderBtn mt-2" data-bs-toggle="modal" data-bs-target="#bookingModal">
+                        Schedule Now
+                    </button>
+                </div>
+
+                <div>
+                    <div class="heroAnimContainer">
+                        <img class="heroImg img1" src="../static/img/backgroundImages/indexPage/indexHeroBgOne.png"
+                            alt="indexHeroImageOne">
+                        <img class="heroImg img2" src="../static/img/backgroundImages/indexPage/indexHeroBgTwo.png"
+                            alt="indexHeroImageTwo">
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="aboutUsSection bg-dark" id="aboutUsSection">
+
+            <div class="aboutUsHeader">
+                <img src="../static/img/backgroundImages/indexPage/handLeft.png" class="paw paw-left" alt="paw left">
+
+                <div class="aboutUsHeaderText">
+                    <h2>ABOUT US</h2>
+                </div>
+
+                <img src="../static/img/backgroundImages/indexPage/handRight.png" class="paw paw-right" alt="paw right">
+            </div>
+
+
+            <div class="aboutUsWrapper d-flex">
+                <div class="aboutUsImg">
+                    <img src="../static/img/backgroundImages/indexPage/aboutUsImgOne.png" alt="aboutUsImgOne"
+                        data-aos="fade-right">
+                </div>
+                <div class="aboutUsContent">
+                    <p><span class="fw-bold">Elite Pet Grooming</span> is a dedicated grooming and wellness space where
+                        pets receive the care, comfort, and attention they deserve.</p>
+
+                    <p>At <span class="fw-bold">Elite Pet Grooming</span>, grooming is more than just a makeover — it’s
+                        about keeping pets clean, healthy, comfortable, and happy. Our professional groomers use
+                        pet-safe products and gentle techniques to make every grooming experience safe and stress-free.
+                    </p>
+
+                    <p>From refreshing baths to complete grooming sessions, we focus on hygiene, coat care, and your
+                        pet’s overall wellbeing — because every pet deserves the best care.</p>
+
+                    <p>Our online booking system makes it easy to schedule your pet’s grooming session at your
+                        convenience.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Our  Services Section -->
+        <section>
+            <div class="aboutUsHeader">
+                <img src="../static/img/backgroundImages/indexPage/handLeft.png" class="paw paw-left" alt="paw left">
+
+                <div class="aboutUsHeaderText">
+                    <h2>Our Services</h2>
+                </div>
+
+                <img src="../static/img/backgroundImages/indexPage/handRight.png" class="paw paw-right" alt="paw right">
+            </div>
+
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+
+                    <!-- Card 1 -->
+                    <div class="swiper-slide">
+                        <div class="serviceCard">
+                            <div class="serviceCardHeader">
+                                <h4>GENTLE SPA BATH</h4>
+                            </div>
+
+                            <div class="serviceCardCont text-white">
+                                <ul>
+                                    <li>Gentle Shampoo Wash</li>
+                                    <li>Nail Trimming</li>
+                                    <li>Ear Care</li>
+                                    <li>Coat Brushing</li>
+                                    <li>Pet Fragrance Spray</li>
+                                    <li>Mouth Freshener</li>
+                                    <li>Teeth Cleaning</li>
+                                </ul>
+                                <div class="bg-white text-primary p-3 serviceByFooter">
+                                    <p>
+                                        Puppy ₹900 / Adult ₹1300
+                                    </p>
+                                </div>
+
+                                <div>
+                                    <button class="indexOrderBtn" data-bs-toggle="modal"
+                                        data-bs-target="#separateServiceModal" data-service="Gentle Spa Bath">
+                                        Schedule Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="swiper-slide">
+                        <div class="serviceCard">
+                            <div class="serviceCardHeader">
+                                <h4>PREMIUM SPA BATH</h4>
+                            </div>
+
+                            <div class="serviceCardCont text-white">
+                                <ul>
+                                    <li>Bathing with Premium shampoo</li>
+                                    <li>Bathing with Premium Conditioner</li>
+                                    <li>Nail Clipping</li>
+                                    <li>Ear Cleaning</li>
+                                    <li>Combing / Brushing</li>
+                                    <li>Body Spray</li>
+                                    <li>Mouth Freshener / Teeth Cleaning</li>
+                                    <li>Paw Cream With Paw Massage</li>
+                                </ul>
+                                <div class="bg-white text-primary p-3 serviceByFooter">
+                                    <p>
+                                        Puppy ₹1200 / Adult ₹1400
+                                    </p>
+                                </div>
+
+                                <div>
+                                    <button class="indexOrderBtn" data-bs-toggle="modal"
+                                        data-bs-target="#separateServiceModal" data-service="Premium Spa Bath">
+                                        Schedule Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="swiper-slide">
+                        <div class="serviceCard">
+                            <div class="serviceCardHeader">
+                                <h4>BASIC GROOMING</h4>
+                            </div>
+
+                            <div class="serviceCardCont text-white">
+                                <ul>
+                                    <li>Bathing with shampoo</li>
+                                    <li>Nail clipping</li>
+                                    <li>Ear Cleaning</li>
+                                    <li>Hygiene Trim</li>
+                                    <li>Face Correction</li>
+                                    <li>Combing / Brushing</li>
+                                    <li>Body Spray</li>
+                                    <li>Mouth Freshener / Teeth Cleaning</li>
+                                </ul>
+                                <div class="bg-white text-primary p-3 serviceByFooter">
+                                    <p>
+                                        Puppy ₹1200 / Adult ₹1400
+                                    </p>
+                                </div>
+
+                                <div>
+                                    <button class="indexOrderBtn" data-bs-toggle="modal"
+                                        data-bs-target="#separateServiceModal" data-service="Basic Grooming">
+                                        Schedule Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="swiper-slide">
+                        <div class="serviceCard">
+                            <div class="serviceCardHeader">
+                                <h4>PREMIUM BASIC</h4>
+                            </div>
+
+                            <div class="serviceCardCont text-white">
+                                <ul>
+                                    <li>Bathing with Premium Shampoo</li>
+                                    <li>Bathing with Premium Conditioner</li>
+                                    <li>Nail Clipping /Ear Cleaning</li>
+                                    <li>Hygiene Trim</li>
+                                    <li>Face Correction</li>
+                                    <li>Combining / Brushing / Body Spray</li>
+                                    <li>Mouth Freshener / Teeth Cleaning</li>
+                                    <li>Paw Cream With Paw Massage</li>
+                                </ul>
+                                <div class="bg-white text-primary p-3 serviceByFooter">
+                                    <p>
+                                        Puppy ₹1600 / Adult ₹1800
+                                    </p>
+                                </div>
+
+                                <div>
+                                    <button class="indexOrderBtn" data-bs-toggle="modal"
+                                        data-bs-target="#separateServiceModal" data-service="Premium Basic">
+                                        Schedule Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="swiper-slide">
+                        <div class="serviceCard">
+                            <div class="serviceCardHeader">
+                                <h4>Full Service</h4>
+                            </div>
+
+                            <div class="serviceCardCont text-white">
+                                <ul>
+                                    <li>Bathing with Shampoo</li>
+                                    <li>Nail Clipping / Ear Cleaning</li>
+                                    <li>Sanitary Trim</li>
+                                    <li>Face Correction</li>
+                                    <li>Full Body Hair Styling or Zero Cut</li>
+                                    <li>Combing / Brushing / Deshedding</li>
+                                    <li>Body Spray</li>
+                                    <li>Mouth Freshener / Teeth Cleaning</li>
+                                </ul>
+                                <div class="bg-white text-primary p-3 serviceByFooter">
+                                    <p>
+                                        PRICE ₹1700
+                                    </p>
+                                </div>
+
+                                <div>
+                                    <button class="indexOrderBtn" data-bs-toggle="modal"
+                                        data-bs-target="#separateServiceModal" data-service="Full Service">
+                                        Schedule Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 6 -->
+                    <div class="swiper-slide">
+                        <div class="serviceCard">
+                            <div class="serviceCardHeader">
+                                <h4>PREMIUM FULL SERVICE</h4>
+                            </div>
+
+                            <div class="serviceCardCont text-white">
+                                <ul>
+                                    <li>Bathing with Premium Shampoo</li>
+                                    <li>Bathing with Premium Conditioner</li>
+                                    <li>Nail Clipping / Ear Clean / Body Spray</li>
+                                    <li>Sanitary Trim / Face Correction</li>
+                                    <li>Full Body Hair Styling or Zero Cut</li>
+                                    <li>Combing / Brushing / Deshedding</li>
+                                    <li>Mouth Freshener / Teeth Cleaning</li>
+                                    <li>Paw Cream with Paw Massage</li>
+                                </ul>
+                                <div class="bg-white text-primary p-3 serviceByFooter">
+                                    <p>
+                                        PRICE ₹2200
+                                    </p>
+                                </div>
+
+                                <div>
+                                    <button class="indexOrderBtn" data-bs-toggle="modal"
+                                        data-bs-target="#separateServiceModal" data-service="Premium Full Service">
+                                        Schedule Now
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Navigation -->
+                <div class="swiper-button-next custom-next mt-5">
+                    <i class="fa-sharp fa-regular fa-arrow-right-to-arc fs-1 mb-3"></i>
+                </div>
+                <div class="swiper-button-prev custom-prev mt-5">
+                    <i class="fa-sharp fa-regular fa-arrow-left-to-arc fs-1 mb-3"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seperate Service Section -->
+        <section class="mt-5">
+            <div class="seperateCont">
+                <img src="../static/img/backgroundImages/indexPage/servicesImgOne.png" alt="Seperate Service Image"
+                    data-aos="fade-right">
+
+                <div class="serviceCard seperateServiceCard">
+                    <div class="serviceCardHeader">
+                        <h4>SEPARATE SERVICE</h4>
+                    </div>
+
+                    <div class="serviceCardCont text-white seperateServiceCont">
+                        <ul>
+                            <li>Luxury Spa Bath <br>
+                                <span class="fs-6">(Toy Breed) - ₹ 750 (Large Breed) - ₹ 950 </span>
+                            </li>
+                            <li>Therapeutic Bath <span class="fw-bold sepPrice">₹ 850</span></li>
+                            <li>Relaxing Bath <br>
+                                <span class="fs-6">(Toy Breed) - ₹ 550 (Large Breed) - ₹ 700
+                                </span>
+                            </li>
+                            <li>Paw Care <span class="fw-bold sepPrice">₹ 250</span></li>
+                            <li>Ear Care <span class="fw-bold sepPrice">₹ 250</span></li>
+                            <li>Coat De-Shedding <span class="fw-bold sepPrice">₹ 550</span></li>
+                            <li>Coat De-Matting (M) <span class="fw-bold sepPrice">₹ 550</span></li>
+                            <li>Coat De-Matting (L) <span class="fw-bold sepPrice">₹ 850</span></li>
+                            <li>Coat De-Matting (XL) <span class="fw-bold sepPrice">₹ 1,150</span></li>
+                            <li>Complete Hair Trim <span class="fw-bold sepPrice">₹ 1,050</span></li>
+                        </ul>
+                        <div>
+                            <button class="indexOrderBtn" data-bs-toggle="modal" data-bs-target="#separateServiceModal"
+                                data-service="Separate Service">
+                                Schedule Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial -->
+        <section class="testimonialSection">
+            <div class="aboutUsHeader">
+                <img src="../static/img/backgroundImages/indexPage/handLeft.png" class="paw paw-left" alt="paw left">
+
+                <div class="aboutUsHeaderText">
+                    <h2>WHAT PET PARENTS SAY</h2>
+                </div>
+
+                <img src="../static/img/backgroundImages/indexPage/handRight.png" class="paw paw-right" alt="paw right">
+            </div>
+
+
+            <!-- Feedback Cards -->
+            <div class="swiper feedBackSwipper">
+                <div class="swiper-wrapper">
+
+                    <!-- One -->
+                    <div class="swiper-slide">
+                        <div class="testimonialCard">
+                            <div class="quoteCircle">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+
+                            <p class="testimonialText">
+                                Excellent grooming service! My pet was treated with so much care and patience. The
+                                grooming was done
+                                professionally, and my pet came back looking clean, fresh, and happy. Really impressed
+                                with the service
+                                and attention given to every detail. Highly recommended!
+                            </p>
+
+                            <div class="dividerLine"></div>
+
+                            <p class="clientName fw-bold">ViknesVaran @ Raj Kumar</p>
+
+                            <div class="starRating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Two -->
+                    <div class="swiper-slide">
+                        <div class="testimonialCard">
+                            <div class="quoteCircle">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+
+                            <p class="testimonialText">
+                                Very clean and professional grooming space. The staff were friendly and handled my pet
+                                gently throughout
+                                the session. I really liked the way they cared for my pet and maintained a comfortable
+                                environment.
+                                Definitely a great place for pet grooming.
+                            </p>
+
+
+                            <div class="dividerLine"></div>
+
+                            <p class="clientName fw-bold">Surya</p>
+
+                            <div class="starRating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Three -->
+                    <div class="swiper-slide">
+                        <div class="testimonialCard">
+                            <div class="quoteCircle">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+
+                            <p class="testimonialText">
+                                Had a wonderful grooming experience for my pet. The team was very patient, caring, and
+                                professional.
+                                Everything was handled smoothly, from the bath to the final grooming. My pet looked
+                                neat, fresh, and
+                                comfortable after the session. Truly satisfied with the service.
+                            </p>
+
+                            <div class="dividerLine"></div>
+
+                            <p class="clientName fw-bold">Sri Ram</p>
+
+                            <div class="starRating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Four -->
+                    <div class="swiper-slide">
+                        <div class="testimonialCard">
+                            <div class="quoteCircle">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+
+                            <p class="testimonialText">
+                                Took my dog for grooming and loved the overall experience. The staff were kind, gentle,
+                                and very
+                                attentive. My dog looked clean, fresh, and well groomed after the session. The service
+                                was smooth and
+                                professional. I will definitely visit again!
+                            </p>
+
+                            <div class="dividerLine"></div>
+
+                            <p class="clientName fw-bold">Sudarshan</p>
+
+                            <div class="starRating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Five -->
+                    <div class="swiper-slide">
+                        <div class="testimonialCard">
+                            <div class="quoteCircle">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+
+                            <p class="testimonialText">
+                                Really happy with the grooming service. The groomers were gentle and made my pet feel
+                                comfortable.
+                                Everything was done neatly and with great attention. My pet came back looking adorable
+                                and fresh.
+                                Excellent experience overall and highly recommended.
+                            </p>
+
+                            <div class="dividerLine"></div>
+
+                            <p class="clientName fw-bold">Venkadesh</p>
+
+                            <div class="starRating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Six -->
+                    <div class="swiper-slide">
+                        <div class="testimonialCard">
+                            <div class="quoteCircle">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+
+                            <p class="testimonialText">
+                                Such a lovely grooming experience for my pet. The staff were caring, friendly, and
+                                handled everything
+                                patiently. The grooming was done perfectly, and my pet looked clean and well maintained.
+                                Very happy with
+                                the service and would definitely recommend it.
+                            </p>
+
+                            <div class="dividerLine"></div>
+
+                            <p class="clientName fw-bold">Ajith</p>
+
+                            <div class="starRating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Seven -->
+                    <div class="swiper-slide">
+                        <div class="testimonialCard">
+                            <div class="quoteCircle">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+
+                            <p class="testimonialText">
+                                My pet had a great grooming session here. The team was very gentle and took good care
+                                throughout the
+                                process. They were friendly, professional, and paid attention to every detail. My pet
+                                looked wonderful
+                                after the grooming. Really pleased with the service.
+                            </p>
+
+                            <div class="dividerLine"></div>
+
+                            <p class="clientName fw-bold">Akshaya</p>
+
+                            <div class="starRating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Eight -->
+                    <div class="swiper-slide">
+                        <div class="testimonialCard">
+                            <div class="quoteCircle">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+
+                            <p class="testimonialText">
+                                One of the best pet grooming experiences I have had. The staff were extremely friendly
+                                and caring.
+                                They handled my pet with patience and made sure everything was comfortable. The grooming
+                                was neat and
+                                professional. Very satisfied with the overall service.
+                            </p>
+
+                            <div class="dividerLine"></div>
+
+                            <p class="clientName fw-bold">Ben 10</p>
+
+                            <div class="starRating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Nine -->
+                    <div class="swiper-slide">
+                        <div class="testimonialCard">
+                            <div class="quoteCircle">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+
+                            <p class="testimonialText">
+                                Great grooming service with a friendly and caring team. They took proper care of my pet
+                                and completed
+                                the grooming neatly. The entire experience was comfortable and stress-free. My pet
+                                looked fresh and happy
+                                after the session. Highly recommended for pet owners.
+                            </p>
+
+                            <div class="dividerLine"></div>
+
+                            <p class="clientName fw-bold">Leo Das</p>
+
+                            <div class="starRating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ten -->
+                    <div class="swiper-slide">
+                        <div class="testimonialCard">
+                            <div class="quoteCircle">
+                                <i class="fa-solid fa-quote-right"></i>
+                            </div>
+
+                            <p class="testimonialText">
+                                Very happy with the grooming service. The staff were professional, friendly, and handled
+                                my pet with
+                                great care. The grooming was done cleanly and the final result was excellent. A
+                                comfortable place with
+                                quality service. Will definitely come back again.
+                            </p>
+
+
+                            <div class="dividerLine"></div>
+
+                            <p class="clientName fw-bold">Dheeran</p>
+
+                            <div class="starRating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer class="footerSection">
+            <div class="container py-5">
+                <div class="row gy-4">
+
+                    <!-- Logo & About -->
+                    <div class="col-lg-3 col-md-6">
+                        <img src="../static/img/appLogo/appLogo.png" alt="logo" height="180">
+
+                        <h6 class="socialTitle">Follow Us</h6>
+
+                        <div class="footerIcons d-flex gap-3">
+
+                            <a href="https://www.instagram.com/__.rxjkumar?igsh=MTVmMTRpdTBxZmQ5OQ%3D%3D"
+                                target="_blank">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footerTitle">Quick Links</h5>
+
+                        <ul class="footerLinks">
+                            <li><i class="fa-solid fa-paw text-primary"></i>
+                                <a href="/index" class="activeLink">Home</a>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-paw text-primary"></i><a href="/index#aboutUsSection">About Us</a>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-paw text-primary"></i><a href="/services">Services</a>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-paw text-primary"></i><a href="/contactUs">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Services -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footerTitle">Services</h5>
+
+                        <ul class="footerLinks">
+                            <li data-bs-toggle="modal" data-bs-target="#separateServiceModal"
+                                data-service="Gentle Spa Bath">
+                                <i class="fa-solid fa-paw text-primary"></i>Gentle Spa Bath
+                            </li>
+                            <li data-bs-toggle="modal" data-bs-target="#separateServiceModal"
+                                data-service="Premium Spa Bath"><i class="fa-solid fa-paw text-primary"></i>Premium Spa
+                                Bath</li>
+                            <li data-bs-toggle="modal" data-bs-target="#separateServiceModal"
+                                data-service="Basic Grooming"><i class="fa-solid fa-paw text-primary"></i>Basic
+                                Grooming</li>
+                            <li data-bs-toggle="modal" data-bs-target="#separateServiceModal"
+                                data-service="Premium Basic"><i class="fa-solid fa-paw text-primary"></i>Premium Basic
+                            </li>
+                            <li data-bs-toggle="modal" data-bs-target="#separateServiceModal"
+                                data-service="Full Service"><i class="fa-solid fa-paw text-primary"></i>Full Service
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footerTitle">Contact</h5>
+
+                        <ul class="contactList list-unstyled">
+                            <li class="contactItem">
+                                <span class="contactLabel">Phone :</span>
+                                <span class="contactValue">
+                                    <a href="https://wa.me/919445437069" target="_blank">+91 9445437069
+                                    </a>
+                                </span>
+                            </li>
+
+                            <li class="contactItem">
+                                <span class="contactLabel">Email :</span>
+                                <span class="contactValue">
+                                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vikneshvaren2@gmail.com"
+                                        target="_blank">
+                                        vikneshvaren2@gmail.com
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="contactItem">
+                                <span class="contactLabel">Address :</span>
+                                <span class="contactValue">
+                                    8/133E Papankulam, Mainroad, Madavarvillagam,627423
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </footer>
+       
+
+
+
+
+        <!-- Off canvas For mobiles and tablet -->
+        <div class="offcanvas offcanvas-end " tabindex="-1" id="mobileNav"
+            style="height: 40vh;  border-bottom-left-radius: 30px;">
+            <div class="offcanvas-header border-bottom  py-3" style="background-color: #232323;">
+                <img src="../static/img/appLogo/appLogo.png" alt="Logo" class="appNavLogo">
+                <i class="fa-regular fa-circle-xmark text-primary fs-2 cursorPointer position-absolute end-0 me-3"
+                    data-bs-dismiss="offcanvas"></i>
+            </div>
+
+            <div class="offcanvas-body d-flex flex-column align-items-center gap-4">
+
+                <a href="/index" class="mobileNavLink active">Home</a>
+
+                <a href="/services" class="mobileNavLink">Services</a>
+
+                <a href="/contactUs" class="mobileNavLink">Contact Us</a>
+
+            </div>
+        </div>
+
+        <!-- Preloader -->
+        <div id="preloader">
+            <div class="preloaderInner">
+                <img src="../static/img/appLogo/appLogo.png" alt="Elite Pet Grooming Logo"
+                    class="preloaderLogo img-fluid" width="160">
+
+                <div class="loaderRing"></div>
+            </div>
+        </div>
+
+        <!-- Floating whatsapp -->
+        <div class="floatingWhatsApp" id="waFloating">
+            <a href="https://wa.me/919445437069" target="_blank" class="floatingWhatsApp dockSplit"
+                aria-label="Chat on WhatsApp">
+                <span class="waIconWrap">
+                    <i class="fa-brands fa-whatsapp text-white"></i>
+                </span>
+                <span class="waBadge">
+                    Get a Quote
+                </span>
+            </a>
+        </div>
+
+        <!-- BOOKING MODAL -->
+        <div class="modal fade bookingModal" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel"
+            aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false">
+
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable bookingDialog">
+
+                <div class="modal-content bookingContent border-0">
+
+                    <!-- HEADER -->
+                    <div class="modal-header border-0 bookingHeader"
+                        style="border-top-left-radius: 0px !important; border-top-right-radius: 0px !important;">
+                        <h5 class="modal-title fw-bold text-primary mb-0 fs-4" id="bookingModalLabel">
+                            <i class="fa-solid fa-paw me-2 pawIcon"></i>Book a Session
+                        </h5>
+                        <i class="fa-regular fa-circle-xmark fs-4 position-absolute end-0 me-3 cursorPointer closeIcon"
+                            data-bs-dismiss="modal"></i>
+                    </div>
+
+                    <!-- STEP INDICATOR -->
+                    <div class="d-flex align-items-center px-4 pt-3 pb-0 stepIndicator">
+
+                        <div class="d-flex flex-column align-items-center gap-1 stepPoint" id="sp-1">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center fw-bold stepCircle activeStep"
+                                id="sc-1">1</div>
+                            <span class="stepLabel activeLabel">Contact</span>
+                        </div>
+
+                        <div class="stepLine"></div>
+
+                        <div class="d-flex flex-column align-items-center gap-1 stepPoint" id="sp-2">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center fw-bold stepCircle"
+                                id="sc-2">2</div>
+                            <span class="stepLabel">Booking</span>
+                        </div>
+
+                    </div>
+
+                    <!-- BODY -->
+                    <div class="modal-body bookingBody">
+
+                        <!-- STEP 1 -->
+                        <div id="step-1">
+                            <p class="sectionTitle">Contact Details</p>
+
+                            <div class="row g-3">
+
+                                <div class="col-12">
+                                    <label class="form-label booking-label">
+                                        Customer Name <span class="requiredStar">*</span>
+                                    </label>
+                                    <input type="text" class="form-control booking-input" name="customerName"
+                                        placeholder="Enter Your Name" />
+                                    <small class="text-white error-msg" id="nameError"></small>
+                                </div>
+
+                                <div class="col-12">
+                                    <label class="form-label booking-label">Contact Number</label>
+                                    <input type="tel" class="form-control booking-input" name="contactNumber"
+                                        placeholder="Enter the Contact Number" />
+                                    <small class="text-white error-msg" id="phoneError"></small>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- STEP 2 -->
+                        <div id="step-2" class="stepHidden">
+
+                            <p class="sectionTitle">Booking Details</p>
+
+                            <div class="row g-3">
+
+                                <div class="col-12 col-sm-6">
+                                    <label class="form-label booking-label">
+                                        Pet Name <span class="requiredStar">*</span>
+                                    </label>
+                                    <input type="text" class="form-control booking-input" name="petName"
+                                        placeholder="Enter Pet Name" />
+                                    <small class="text-white error-msg" id="petNameError"></small>
+                                </div>
+
+                                <div class="col-12 col-sm-6">
+                                    <label class="form-label booking-label">
+                                        Pet Age <span class="requiredStar">*</span>
+                                    </label>
+                                    <input type="text" class="form-control booking-input" name="petAge"
+                                        placeholder="e.g. 3" />
+                                    <small class="text-white error-msg" id="petAgeError"></small>
+                                </div>
+
+                                <div class="col-12">
+                                    <label class="form-label booking-label">Breed</label>
+                                    <select class="form-select booking-input" name="breed">
+                                        <option value="">— Select Breed —</option>
+                                        <option>Beagle</option>
+                                        <option>Shih Tzu</option>
+                                        <option>Husky</option>
+                                        <option>Golden Retriever</option>
+                                        <option>Labrador</option>
+                                        <option>Pomeranian</option>
+                                        <option>Persian Cat</option>
+                                        <option>German Shepherd</option>
+                                        <option>Poodle</option>
+                                        <option>Maltese</option>
+                                        <option>Chow Chow</option>
+                                        <option>Lhasa Apso</option>
+                                        <option>Pug</option>
+                                        <option>Country Dog</option>
+                                        <option>Country Cat</option>
+                                        <option>Others</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-12 stepHidden" id="separateBreedWrapper">
+                                    <label class="form-label booking-label">Other Breed</label>
+                                    <input type="text" class="form-control booking-input" name="otherBreed"
+                                        placeholder="Enter Your Breed Name" />
+                                </div>
+
+                                <div class="col-12">
+                                    <label class="form-label booking-label">Service</label>
+                                    <select class="form-select booking-input" name="service">
+                                        <option value="">— Select Service —</option>
+                                        <option>Gentle Spa Bath</option>
+                                        <option>Premium Spa Bath</option>
+                                        <option>Basic Grooming</option>
+                                        <option>Premium Basic</option>
+                                        <option>Full Service</option>
+                                        <option>Premium Full Service</option>
+                                        <option>Separate Service</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-12 stepHidden" id="separateServiceWrapper">
+                                    <label class="form-label booking-label">Select Separate Service</label>
+                                    <select class="form-select booking-input" name="separateService">
+                                        <option value="">— Select Separate Service —</option>
+                                        <option>Premium Bath (Toy breed)-₹ 700 (Large breed)-₹ 900</option>
+                                        <option>Medicated Bath ₹ 800</option>
+                                        <option>Gentle Bath (Toy breed)-₹ 500 (Large breed)-₹650</option>
+                                        <option>Nail Clipping ₹ 210</option>
+                                        <option>Ear Cleaning ₹ 210</option>
+                                        <option>Full Body Hair Cut ₹ 850</option>
+                                        <option>De-Shedding ₹ 500</option>
+                                        <option>De-Matting (M) ₹ 500</option>
+                                        <option>De-Matting (L) ₹ 800</option>
+                                        <option>De-Matting (XL) ₹ 1,100</option>
+                                        <option>Hair Cut ₹ 999</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-12">
+                                    <label class="form-label booking-label">
+                                        Appointment Date <span class="requiredStar">*</span>
+                                    </label>
+
+                                    <input type="date" class="form-control booking-input booking-date-input"
+                                        name="appointmentDate" id="appointmentDate" />
+
+                                    <small class="text-white error-msg" id="appointmentDateError"></small>
+                                </div>
+
+                                <div class="col-12">
+
+                                    <label class="form-label booking-label">
+                                        Appointment Time <span class="requiredStar">*</span>
+                                    </label>
+
+                                    <div class="appointment-time-wrapper">
+
+                                        <!-- TIME INPUT -->
+                                        <input type="time" class="form-control booking-input booking-time-input"
+                                            name="appointmentTime" id="appointmentTime" />
+
+                                        <!-- AM PM TOGGLE -->
+                                        <div class="amPmToggle">
+
+                                            <input type="radio" class="btn-check" name="timeFormat" id="amOption"
+                                                value="AM" checked>
+
+                                            <label class="btn amPmBtn" for="amOption">
+                                                AM
+                                            </label>
+
+                                            <input type="radio" class="btn-check" name="timeFormat" id="pmOption"
+                                                value="PM">
+
+                                            <label class="btn amPmBtn" for="pmOption">
+                                                PM
+                                            </label>
+
+                                        </div>
+
+                                    </div>
+
+                                    <small class="text-white error-msg" id="appointmentTimeError"></small>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FOOTER -->
+                    <div class="modal-footer border-0 bookingFooter">
+
+                        <div id="footer-1" class="w-100 d-flex justify-content-end">
+                            <button class="indexOrderBtn">
+                                Continue <i class="fa-solid fa-arrow-right ms-1"></i>
+                            </button>
+                        </div>
+
+                        <div id="footer-2" class="w-100 d-flex justify-content-between align-items-center stepHidden">
+                            <button class="btn-step-back">
+                                <i class="fa-solid fa-arrow-left me-1"></i> Back
+                            </button>
+                            <button type="button" class="indexOrderBtn" id="bookNowBtn">
+                                <i class="fa-solid fa-calendar-check me-1"></i> Schedule Now
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Seperate Service Modal -->
+        <div class="modal fade separateServiceModal" id="separateServiceModal" tabindex="-1"
+            aria-labelledby="separateServiceModalLabel" aria-hidden="true" data-bs-backdrop="static"
+            data-bs-keyboard="false">
+
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable bookingDialog">
+
+                <div class="modal-content bookingContent border-0">
+
+
+
+                    <!-- HEADER -->
+                    <div class="modal-header border-0 bookingHeader">
+                        <h5 class="modal-title fw-bold text-primary mb-0 fs-6" id="separateServiceModalLabel">
+                            <i class="fa-solid fa-paw me-2 pawIcon fs-2"></i>Separate Service Booking
+                        </h5>
+                        <i class="fa-regular fa-circle-xmark fs-4 position-absolute end-0 me-3 cursorPointer closeIcon"
+                            data-bs-dismiss="modal"></i>
+                    </div>
+
+                    <!-- BODY -->
+                    <div class="modal-body bookingBody sepServiceBody">
+
+                        <p class="sectionTitle">Booking Details</p>
+
+                        <div class="row g-3">
+
+                            <!-- Customer -->
+                            <div class="col-12">
+                                <label class="form-label booking-label">Customer Name <span
+                                        class="requiredStar">*</span></label>
+                                <input type="text" class="form-control booking-input" name="customerName"
+                                    placeholder="Enter Your Name">
+                                <small class="text-white" id="separateNameError"></small>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label booking-label">Contact Number</label>
+                                <input type="tel" class="form-control booking-input" name="contactNumber"
+                                    placeholder="Enter Contact Number">
+                                <small class="text-white" id="separatePhoneError"></small>
+                            </div>
+
+                            <div class="col-12 col-sm-6">
+                                <label class="form-label booking-label">Pet Name</label>
+                                <input type="text" class="form-control booking-input" name="petName"
+                                    placeholder="Enter Pet Name">
+                                <small class="text-white error-msg" id="separatePetNameError"></small>
+                            </div>
+
+                            <div class="col-12 col-sm-6">
+                                <label class="form-label booking-label">Pet Age</label>
+                                <input type="text" class="form-control booking-input" name="petAge"
+                                    placeholder="e.g. 3">
+                                <small class="text-white error-msg" id="separatePetAgeError"></small>
+                            </div>
+
+                            <!-- Breed -->
+                            <div class="col-12">
+                                <label class="form-label booking-label">Breed</label>
+                                <select class="form-select booking-input" name="breed">
+                                    <option value="">— Select Breed —</option>
+                                    <option>Beagle</option>
+                                    <option>Shih Tzu</option>
+                                    <option>Husky</option>
+                                    <option>Golden Retriever</option>
+                                    <option>Labrador</option>
+                                    <option>Pomeranian</option>
+                                    <option>Persian Cat</option>
+                                    <option>German Shepherd</option>
+                                    <option>Poodle</option>
+                                    <option>Maltese</option>
+                                    <option>Chow Chow</option>
+                                    <option>Lhasa Apso</option>
+                                    <option>Pug</option>
+                                    <option>Country Dog</option>
+                                    <option>Country Cat</option>
+                                    <option>Others</option>
+                                </select>
+
+                                <small class="text-white error-msg" id="separateBreedError"></small>
+
+                            </div>
+
+                            <div class="col-12 stepBreedHidden" id="separateBreedWrappers">
+                                <label class="form-label booking-label">Other Breed</label>
+                                <input type="text" class="form-control booking-input" name="otherBreed"
+                                    placeholder="Enter Your Breed Name" />
+                            </div>
+
+                            <!-- Separate Service -->
+                            <div class="col-12">
+                                <label class="form-label booking-label">Service</label>
+                                <input type="text" class="form-control booking-input" name="service"
+                                    placeholder="Service" readonly>
+                            </div>
+
+                            <!-- If Seperate Service then this dropdown appears -->
+                            <div class="col-12 seperateStepHidden" id="separateServiceWrappers">
+                                <label class="form-label booking-label">Select Separate Service</label>
+
+                                <select class="form-select booking-input" name="separateService">
+                                    <option value="">— Select Separate Service —</option>
+                                    <option>Premium Bath (Toy breed)-₹ 700 (Large breed)-₹ 900</option>
+                                    <option>Medicated Bath ₹ 800</option>
+                                    <option>Gentle Bath (Toy breed)-₹ 500 (Large breed)- ₹ 650</option>
+                                    <option>Nail Clipping ₹ 210</option>
+                                    <option>Ear Cleaning ₹ 210</option>
+                                    <option>Full Body Hair Cut ₹ 850</option>
+                                    <option>De-Shedding ₹ 500</option>
+                                    <option>De-Matting (M) ₹ 500</option>
+                                    <option>De-Matting (L) ₹ 800</option>
+                                    <option>De-Matting (XL) ₹ 1,100</option>
+                                    <option>Hair Cut ₹ 999</option>
+                                </select>
+
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label booking-label">
+                                    Appointment Date <span class="requiredStar">*</span>
+                                </label>
+
+                                <input type="date" class="form-control booking-input booking-date-input"
+                                    name="appointmentDate" id="appointmentDate" />
+
+                                <small class="text-white error-msg" id="separateAppointmentDateError"></small>
+                            </div>
+
+                            <div class="col-12">
+
+                                <label class="form-label booking-label">
+                                    Appointment Time <span class="requiredStar">*</span>
+                                </label>
+
+                                <div class="appointment-time-wrapper">
+
+                                    <!-- TIME INPUT -->
+                                    <input type="time" class="form-control booking-input booking-time-input"
+                                        name="appointmentTime" id="appointmentTime" />
+
+                                    <!-- AM PM TOGGLE -->
+                                    <div class="amPmToggle">
+
+                                        <input type="radio" class="btn-check" name="timeFormat" id="separateAmOption"
+                                            value="AM" checked>
+
+                                        <label class="btn amPmBtn" for="separateAmOption">
+                                            AM
+                                        </label>
+
+                                        <input type="radio" class="btn-check" name="timeFormat" id="separatePmOption"
+                                            value="PM">
+
+                                        <label class="btn amPmBtn" for="separatePmOption">
+                                            PM
+                                        </label>
+
+                                    </div>
+
+                                </div>
+
+                                <small class="text-white error-msg" id="separateAppointmentTimeError"></small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- FOOTER -->
+                    <div class="modal-footer border-0 bookingFooter justify-content-end">
+
+                        <button type="button" class="indexOrderBtn" id="separateBookNowBtn">
+                            <i class="fa-solid fa-calendar-check me-1"></i> Schedule Now
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Izi Confirm Modal -->
+        <div id="iziConfirmModal"></div>
+
+        <!-- jQuery -->
+        <script src="../static/vendor/jquery/jquery-3.7.0.min.js"></script>
+
+        <!-- iziToast -->
+        <script src="https://cdn.jsdelivr.net/npm/izitoast/dist/js/iziToast.min.js"></script>
+
+        <!-- iziModal -->
+        <script src="https://cdn.jsdelivr.net/npm/izimodal/js/iziModal.min.js"></script>
+
+        <!-- Bootstrap -->
+        <script src="../static/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+        <!-- FIRST load Swiper -->
+        <script src="../static/vendor/swiper/swiper-bundle.min.js"></script>
+        <script>document.addEventListener("DOMContentLoaded", () => {
+
+                // ==============================
+                // HERO / MAIN SWIPER
+                // ==============================
+                const mainSwiperEl = document.querySelector(".mySwiper");
+
+                let mainSwiper;
+
+                if (mainSwiperEl) {
+                    mainSwiper = new Swiper(".mySwiper", {
+                        loop: true,
+                        spaceBetween: 20,
+                        slidesPerView: 4,
+
+                        autoplay: {
+                            delay: 3000,
+                            disableOnInteraction: false,
+                        },
+
+                        navigation: {
+                            nextEl: ".custom-prev",
+                            prevEl: ".custom-next",
+                        },
+
+                        breakpoints: {
+                            0: { slidesPerView: 1, spaceBetween: 15 },
+                            425: { slidesPerView: 1, spaceBetween: 15 },
+                            768: { slidesPerView: 1, spaceBetween: 15 },
+                            1024: { slidesPerView: 3, spaceBetween: 20 }
+                        }
+                    });
+                }
+
+                // ==============================
+                // FEEDBACK SWIPER
+                // ==============================
+                const feedbackSwiperEl = document.querySelector(".feedBackSwipper");
+
+                let feedbackSwiper;
+
+                if (feedbackSwiperEl) {
+                    feedbackSwiper = new Swiper(".feedBackSwipper", {
+                        loop: true,
+                        spaceBetween: 30,
+                        slidesPerView: 4,
+                        speed: 1000,
+
+                        autoplay: {
+                            delay: 1000,
+                            disableOnInteraction: false,
+                            pauseOnMouseEnter: true
+                        },
+
+                        breakpoints: {
+                            0: { slidesPerView: 1, spaceBetween: 15 },
+                            425: { slidesPerView: 1, spaceBetween: 15 },
+                            768: { slidesPerView: 2, spaceBetween: 20 },
+                            1024: { slidesPerView: 3, spaceBetween: 25 },
+                            1440: { slidesPerView: 4, spaceBetween: 30 }
+                        }
+                    });
+
+                    // ==============================
+                    // HOVER PAUSE / PLAY
+                    // ==============================
+                    feedbackSwiperEl.addEventListener("mouseenter", () => {
+                        if (feedbackSwiper?.autoplay) {
+                            feedbackSwiper.autoplay.stop();
+                        }
+                    });
+
+                    feedbackSwiperEl.addEventListener("mouseleave", () => {
+                        if (feedbackSwiper?.autoplay) {
+                            feedbackSwiper.autoplay.start();
+                        }
+                    });
+                }
+
+            });</script>
+
+        <!-- THEN initialize -->
+        <script>
+            // Pre Loader Js
+            window.addEventListener("load", () => {
+                const preloader = document.getElementById("preloader");
+
+                if (sessionStorage.getItem("preloaderShown")) {
+                    preloader.remove();
+                    return;
+                }
+
+                setTimeout(() => {
+                    preloader.classList.add("hide");
+
+                    setTimeout(() => {
+                        preloader.remove();
+                    }, 600);
+
+                    sessionStorage.setItem("preloaderShown", "true");
+                }, 800);
+            });
+
+
+        </script>
+
+        <!-- Utils -->
+        <script src="../static/js/utils/alertAndModals.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/intro.js/minified/intro.min.js"></script>
+
+
+
+        <!-- ES Modules-->
+        <script type="module" src="../static/js/utils/functions.js"></script>
+        <script type="module" src="../static/js/landingPage/index.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+        <script>
+            AOS.init({
+                duration: 800,
+                easing: "ease-in-out",
+                once: true
+            });
+        </script>
+
+
+
+
+</body>
+
+
+</html>

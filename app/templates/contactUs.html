@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="../static/img/appLogo/eliteFavIcon.png" type="image/x-icon">
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS & JS -->
+    <link rel="stylesheet" href="../static/vendor/bootstrap/css/bootstrap.min.css">
+    <script src="../static/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- Theme CSS -->
+    <link rel="stylesheet" href="../static/css/appTheme/variable.css">
+    <!-- Swiper css links -->
+    <link rel="stylesheet" href="../static/vendor/swiper/swiper-bundle.min.css" />
+    <!-- Aos css -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+    <!-- Fontawesome Links -->
+    <link rel="stylesheet" href="../static/vendor/fontAwesome/css/all.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../static/css/landingPage/style.css">
+
+    <!-- iziToast -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/izitoast/dist/css/iziToast.min.css">
+    <!-- iziModal -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/izimodal/css/iziModal.min.css">
+
+    <!-- Tour Plugin -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intro.js/minified/introjs.min.css">
+</head>
+
+<body>
+    <header class="appHeader">
+        <nav class="appNavBar container-fluid d-flex align-items-center justify-content-between">
+            <!-- LOGO  -->
+            <a href="/" class="  text-decoration-none logoWrapper">
+                <img src="../static/img/appLogo/appLogo.png" alt="Logo" class="appNavLogo">
+            </a>
+            <!-- DESKTOP NAV -->
+            <ul class="navLinks mainNav  align-items-center  m-0 list-unstyled d-none d-md-flex px-4">
+
+                <li>
+                    <a href="/index" class="nav-link navMenu text-primary ">
+                        Home
+                    </a>
+                </li>
+                <li>
+                    <a href="/services" class="nav-link navMenu ">
+                        Services
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/contactUs" class="nav-link navMenu active">
+                        Contact Us
+                    </a>
+                </li>
+            </ul>
+            <!-- Mobile an Tab Off canvas Icon -->
+            <i class="fa-sharp fa-solid fa-bars-staggered fs-4  text-primary cursorPointer d-md-none"
+                data-bs-toggle="offcanvas" data-bs-target="#mobileNav"></i>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="contactUsHero">
+            <img src="../static/img/backgroundImages/indexPage/whiteHand.png" alt="petHandImage"
+                class="contactUsLeftHand" height="70">
+            <div class="contactFlowContent">
+                <h1 class="text-primary">
+                    Gentle Care  for Your <br> Furry  Best Friend.
+                </h1>
+
+            </div>
+
+            <img src="../static/img/backgroundImages/indexPage/handRight.png" alt="handRightImg" height="160"
+                class="contactUsRightHand">
+
+
+            <div class="scrollImgWrapper">
+                <div class="imgTrack">
+                    <img src="../static/img/backgroundImages/contactUsPage/contactUsOneImg.png"
+                        style="padding-bottom: 50px;" />
+                    <img src="../static/img/backgroundImages/contactUsPage/contactUsTwoImg.png" />
+                    <img src="../static/img/backgroundImages/contactUsPage/contactUsHeroThree.png" />
+                    <img src="../static/img/backgroundImages/contactUsPage/contactUsHeroFour.png" />
+                </div>
+            </div>
+
+
+        </section>
+
+        <section class="contactBody text-white">
+            <div class="contactUsWrapper d-flex">
+                <div class="contactUsImg">
+                    <img src="../static/img/backgroundImages/contactUsPage/contactCardImg.png" alt="aboutUsImgOne"
+                        data-aos="fade-right">
+                </div>
+                <div class="contactUsContent">
+                    <div class="contactForm  p-4 ">
+                        <h1 class="text-primary  mb-2">Get In Touch</h1>
+                        <p class="mt-5  text-white">Do You Have Any Questions?</p>
+                        <form id="inquiryForm" class="inquiryForm">
+
+                            <div class="row mb-3">
+                                <div class="col-md-6 mb-3">
+                                    <input type="text" id="name" name="name" class="form-control p-3"
+                                        placeholder="Your Name">
+                                    <div class="invalid-feedback"></div>
+                                </div>
+
+                                <div class="col-md-6 mb-3">
+                                    <input type="tel" id="phone" name="phone" class="form-control p-3"
+                                        placeholder="Your Phone">
+                                    <div class="invalid-feedback"></div>
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <div class="col-md-12 mb-3">
+                                    <input type="email" id="email" name="email" class="form-control p-3"
+                                        placeholder="Your Email">
+                                    <!-- <div class="invalid-feedback"></div> -->
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <textarea id="message" name="message" class="form-control p-3" rows="5"
+                                    placeholder="Your Message"></textarea>
+                                <!-- <div class="invalid-feedback"></div> -->
+                            </div>
+
+                            <div class="text-center mt-3">
+                                <button type="submit" class="sendMsg btn bg-primary text-white">
+                                    Send Message
+                                </button>
+                            </div>
+
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Us -->
+        <section class="contactUsSection">
+            <div class="contactUsSection d-flex text-white">
+
+                <div class="contactAddresses p-5">
+                    <div>
+                        <h3 class="mb-5 fs-2">Address</h3>
+                        <!-- <div class="addressDivider">
+                            <span class="line"></span>
+                            <i class="fa-solid fa-star small"></i>
+                            <i class="fa-solid fa-star big"></i>
+                            <i class="fa-solid fa-star small"></i>
+                            <span class="line"></span>
+                        </div> -->
+
+                    </div>
+
+                    <div class="contactUsInfo ">
+                        <div class="contactUsDetail d-flex  align-items-center text-center">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <p class="mb-0 text-start">
+                                8/133E Papankulam, Mainroad, Madavarvillagam, 627423
+                            </p>
+                        </div>
+                        <div class="contactUsDetail d-flex flex-wrap align-items-center gap-2">
+                            <i class="fa-solid fa-envelope"></i>
+                            <p class="mb-0 smallCase">vikneshvaren2@gmail.com</p>
+                        </div>
+                        <div class="contactUsDetail d-flex align-items-center gap-2">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <div class="d-flex flex-column gap-1">
+                                <p class="mb-0"><strong>+91 94454 37069 </strong></p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="contactIframe">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d40805.68834428485!2d77.39475670624502!3d8.795455499240045!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b043b208fc3908b%3A0xf2477fe041c52ce5!2sMain%20Rd%2C%20Tamil%20Nadu%20627423!5e0!3m2!1sen!2sin!4v1786944062237!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <!-- Footer Section -->
+        <footer class="footerSection">
+            <div class="container py-5">
+                <div class="row gy-4">
+
+                    <!-- Logo & About -->
+                    <div class="col-lg-3 col-md-6">
+                        <img src="../static/img/appLogo/appLogo.png" alt="logo" height="180">
+
+                        <h6 class="socialTitle">Follow Us</h6>
+
+                        <div class="footerIcons d-flex gap-3">
+
+
+                            <a href="https://www.instagram.com/__.rxjkumar?igsh=MTVmMTRpdTBxZmQ5OQ%3D%3D"
+                                target="_blank">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footerTitle">Quick Links</h5>
+
+                        <ul class="footerLinks">
+                            <li><i class="fa-solid fa-paw text-primary"></i>
+                                <a href="/index">Home</a>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-paw text-primary"></i><a href="/index#aboutUsSection">About Us</a>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-paw text-primary"></i><a href="/services">Services</a>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-paw text-primary"></i><a href="/contactUs"
+                                    class="activeLink">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Services -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footerTitle">Services</h5>
+
+                        <ul class="footerLinks">
+                            <li data-bs-toggle="modal" data-bs-target="#separateServiceModal"
+                                data-service="Gentle Spa Bath">
+                                <i class="fa-solid fa-paw text-primary"></i>Gentle Spa Bath
+                            </li>
+                            <li data-bs-toggle="modal" data-bs-target="#separateServiceModal"
+                                data-service="Premium Spa Bath"><i class="fa-solid fa-paw text-primary"></i>Premium Spa
+                                Bath</li>
+                            <li data-bs-toggle="modal" data-bs-target="#separateServiceModal"
+                                data-service="Basic Grooming"><i class="fa-solid fa-paw text-primary"></i>Basic
+                                Grooming</li>
+                            <li data-bs-toggle="modal" data-bs-target="#separateServiceModal"
+                                data-service="Premium Basic"><i class="fa-solid fa-paw text-primary"></i>Premium Basic
+                            </li>
+                            <li data-bs-toggle="modal" data-bs-target="#separateServiceModal"
+                                data-service="Full Service"><i class="fa-solid fa-paw text-primary"></i>Full Service
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="footerTitle">Contact</h5>
+
+                        <ul class="contactList list-unstyled">
+                            <li class="contactItem">
+                                <span class="contactLabel">Phone :</span>
+                                <span class="contactValue">
+                                    <a href="https://wa.me/919445437069" target="_blank">+919445437069
+                                    </a>
+                                </span>
+                            </li>
+
+                            <li class="contactItem">
+                                <span class="contactLabel">Email :</span>
+                                <span class="contactValue">
+                                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vikneshvaren2@gmail.com"
+                                        target="_blank">
+                                        vikneshvaren2@gmail.com
+                                    </a>
+                                </span>
+                            </li>
+                            <li class="contactItem">
+                                <span class="contactLabel">Address :</span>
+                                <span class="contactValue">
+                                    8/133E Papankulam, Mainroad, Madavarvillagam,627423
+                                </span>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </footer>
+      
+
+
+
+
+        <!-- Off canvas For mobiles and tablet -->
+        <div class="offcanvas offcanvas-end " tabindex="-1" id="mobileNav"
+            style="height: 40vh;  border-bottom-left-radius: 30px;">
+            <div class="offcanvas-header border-bottom  py-3" style="background-color: #232323;">
+                <img src="../static/img/appLogo/appLogo.png" alt="Logo" class="appNavLogo">
+                <i class="fa-regular fa-circle-xmark text-primary fs-2 cursorPointer position-absolute end-0 me-3"
+                    data-bs-dismiss="offcanvas"></i>
+            </div>
+
+            <div class="offcanvas-body d-flex flex-column align-items-center gap-4">
+
+                <a href="/index" class="mobileNavLink">Home</a>
+
+                <a href="/services" class="mobileNavLink">Services</a>
+
+                <a href="/contactUs" class="mobileNavLink active">Contact Us</a>
+
+            </div>
+        </div>
+
+        <!-- Floating whatsapp -->
+        <div class="floatingWhatsApp">
+            <a href="https://wa.me/919445437069" target="_blank" class="floatingWhatsApp dockSplit"
+                aria-label="Chat on WhatsApp">
+                <span class="waIconWrap">
+                    <i class="fa-brands fa-whatsapp text-white"></i>
+                </span>
+                <span class="waBadge">
+                    Get a Quote
+                </span>
+            </a>
+        </div>
+
+        <!-- BOOKING MODAL -->
+        <div class="modal fade bookingModal" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel"
+            aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false">
+
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable bookingDialog">
+
+                <div class="modal-content bookingContent border-0">
+
+
+
+
+                    <!-- HEADER -->
+                    <div class="modal-header border-0 bookingHeader"
+                        style="border-top-left-radius: 0px !important; border-top-right-radius: 0px !important;">
+                        <h5 class="modal-title fw-bold text-primary mb-0 fs-4" id="bookingModalLabel">
+                            <i class="fa-solid fa-paw me-2 pawIcon"></i>Book a Session
+                        </h5>
+                        <i class="fa-regular fa-circle-xmark fs-4 position-absolute end-0 me-3 cursorPointer closeIcon"
+                            data-bs-dismiss="modal"></i>
+                    </div>
+
+                    <!-- STEP INDICATOR -->
+                    <div class="d-flex align-items-center px-4 pt-3 pb-0 stepIndicator">
+
+                        <div class="d-flex flex-column align-items-center gap-1 stepPoint" id="sp-1">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center fw-bold stepCircle activeStep"
+                                id="sc-1">1</div>
+                            <span class="stepLabel activeLabel">Contact</span>
+                        </div>
+
+                        <div class="stepLine"></div>
+
+                        <div class="d-flex flex-column align-items-center gap-1 stepPoint" id="sp-2">
+                            <div class="rounded-circle d-flex align-items-center justify-content-center fw-bold stepCircle"
+                                id="sc-2">2</div>
+                            <span class="stepLabel">Booking</span>
+                        </div>
+
+                    </div>
+
+                    <!-- BODY -->
+                    <div class="modal-body bookingBody">
+
+                        <!-- STEP 1 -->
+                        <div id="step-1">
+                            <p class="sectionTitle">Contact Details</p>
+
+                            <div class="row g-3">
+
+                                <div class="col-12">
+                                    <label class="form-label booking-label">
+                                        Customer Name <span class="requiredStar">*</span>
+                                    </label>
+                                    <input type="text" class="form-control booking-input" name="customerName"
+                                        placeholder="Enter Your Name" />
+                                    <small class="text-white error-msg" id="nameError"></small>
+                                </div>
+
+                                <div class="col-12">
+                                    <label class="form-label booking-label">Contact Number</label>
+                                    <input type="tel" class="form-control booking-input" name="contactNumber"
+                                        placeholder="Enter the Contact Number" />
+                                    <small class="text-white error-msg" id="phoneError"></small>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- STEP 2 -->
+                        <div id="step-2" class="stepHidden">
+
+                            <p class="sectionTitle">Booking Details</p>
+
+                            <div class="row g-3">
+
+                                <div class="col-12 col-sm-6">
+                                    <label class="form-label booking-label">
+                                        Pet Name <span class="requiredStar">*</span>
+                                    </label>
+                                    <input type="text" class="form-control booking-input" name="petName"
+                                        placeholder="Enter Pet Name" />
+                                    <small class="text-white error-msg" id="petNameError"></small>
+                                </div>
+
+                                <div class="col-12 col-sm-6">
+                                    <label class="form-label booking-label">
+                                        Pet Age <span class="requiredStar">*</span>
+                                    </label>
+                                    <input type="text" class="form-control booking-input" name="petAge"
+                                        placeholder="e.g. 3" />
+                                    <small class="text-white error-msg" id="petAgeError"></small>
+                                </div>
+
+                                <div class="col-12">
+                                    <label class="form-label booking-label">Breed</label>
+                                    <select class="form-select booking-input" name="breed">
+                                        <option value="">— Select Breed —</option>
+                                        <option>Beagle</option>
+                                        <option>Shih Tzu</option>
+                                        <option>Husky</option>
+                                        <option>Golden Retriever</option>
+                                        <option>Labrador</option>
+                                        <option>Pomeranian</option>
+                                        <option>Persian Cat</option>
+                                        <option>German Shepherd</option>
+                                        <option>Poodle</option>
+                                        <option>Maltese</option>
+                                        <option>Chow Chow</option>
+                                        <option>Lhasa Apso</option>
+                                        <option>Pug</option>
+                                        <option>Country Dog</option>
+                                        <option>Country Cat</option>
+                                        <option>Others</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-12 stepHidden" id="separateBreedWrapper">
+                                    <label class="form-label booking-label">Other Breed</label>
+                                    <input type="text" class="form-control booking-input" name="otherBreed"
+                                        placeholder="Enter Your Breed Name" />
+                                </div>
+
+                                <div class="col-12">
+                                    <label class="form-label booking-label">Service</label>
+                                    <select class="form-select booking-input" name="service">
+                                        <option value="">— Select Service —</option>
+                                        <option>Gentle Spa Bath</option>
+                                        <option>Premium Spa Bath</option>
+                                        <option>Basic Grooming</option>
+                                        <option>Premium Basic</option>
+                                        <option>Full Service</option>
+                                        <option>Premium Full Service</option>
+                                        <option>Separate Service</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-12 stepHidden" id="separateServiceWrapper">
+                                    <label class="form-label booking-label">Select Separate Service</label>
+                                    <select class="form-select booking-input" name="separateService">
+                                        <option value="">— Select Separate Service —</option>
+                                        <option>Premium Bath (Toy breed)-₹ 700 (Large breed)-₹ 900</option>
+                                        <option>Medicated Bath ₹ 800</option>
+                                        <option>Gentle Bath (Toy breed)-₹ 500 (Large breed)-₹650</option>
+                                        <option>Nail Clipping ₹ 210</option>
+                                        <option>Ear Cleaning ₹ 210</option>
+                                        <option>Full Body Hair Cut ₹ 850</option>
+                                        <option>De-Shedding ₹ 500</option>
+                                        <option>De-Matting (M) ₹ 500</option>
+                                        <option>De-Matting (L) ₹ 800</option>
+                                        <option>De-Matting (XL) ₹ 1,100</option>
+                                        <option>Hair Cut ₹ 999</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-12">
+                                    <label class="form-label booking-label">
+                                        Appointment Date <span class="requiredStar">*</span>
+                                    </label>
+
+                                    <input type="date" class="form-control booking-input booking-date-input"
+                                        name="appointmentDate" id="appointmentDate" />
+
+                                    <small class="text-white error-msg" id="appointmentDateError"></small>
+                                </div>
+
+                                <div class="col-12">
+
+                                    <label class="form-label booking-label">
+                                        Appointment Time <span class="requiredStar">*</span>
+                                    </label>
+
+                                    <div class="appointment-time-wrapper">
+
+                                        <!-- TIME INPUT -->
+                                        <input type="time" class="form-control booking-input booking-time-input"
+                                            name="appointmentTime" id="appointmentTime" />
+
+                                        <!-- AM PM TOGGLE -->
+                                        <div class="amPmToggle">
+
+                                            <input type="radio" class="btn-check" name="timeFormat" id="amOption"
+                                                value="AM" checked>
+
+                                            <label class="btn amPmBtn" for="amOption">
+                                                AM
+                                            </label>
+
+                                            <input type="radio" class="btn-check" name="timeFormat" id="pmOption"
+                                                value="PM">
+
+                                            <label class="btn amPmBtn" for="pmOption">
+                                                PM
+                                            </label>
+
+                                        </div>
+
+                                    </div>
+
+                                    <small class="text-white error-msg" id="appointmentTimeError"></small>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FOOTER -->
+                    <div class="modal-footer border-0 bookingFooter">
+
+                        <div id="footer-1" class="w-100 d-flex justify-content-end">
+                            <button class="indexOrderBtn">
+                                Continue <i class="fa-solid fa-arrow-right ms-1"></i>
+                            </button>
+                        </div>
+
+                        <div id="footer-2" class="w-100 d-flex justify-content-between align-items-center stepHidden">
+                            <button class="btn-step-back">
+                                <i class="fa-solid fa-arrow-left me-1"></i> Back
+                            </button>
+                            <button type="button" class="indexOrderBtn" id="bookNowBtn">
+                                <i class="fa-solid fa-calendar-check me-1"></i> Schedule Now
+                                
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Seperate Service Modal -->
+        <div class="modal fade separateServiceModal" id="separateServiceModal" tabindex="-1"
+            aria-labelledby="separateServiceModalLabel" aria-hidden="true" data-bs-backdrop="static"
+            data-bs-keyboard="false">
+
+            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable bookingDialog">
+
+                <div class="modal-content bookingContent border-0">
+
+
+
+                    <!-- HEADER -->
+                    <div class="modal-header border-0 bookingHeader">
+                        <h5 class="modal-title fw-bold text-primary mb-0 fs-6" id="separateServiceModalLabel">
+                            <i class="fa-solid fa-paw me-2 pawIcon fs-2"></i>Separate Service Booking
+                        </h5>
+                        <i class="fa-regular fa-circle-xmark fs-4 position-absolute end-0 me-3 cursorPointer closeIcon"
+                            data-bs-dismiss="modal"></i>
+                    </div>
+
+                    <!-- BODY -->
+                    <div class="modal-body bookingBody sepServiceBody">
+
+                        <p class="sectionTitle">Booking Details</p>
+
+                        <div class="row g-3">
+
+                            <!-- Customer -->
+                            <div class="col-12">
+                                <label class="form-label booking-label">Customer Name <span
+                                        class="requiredStar">*</span></label>
+                                <input type="text" class="form-control booking-input" name="customerName"
+                                    placeholder="Enter Your Name">
+                                <small class="text-white" id="separateNameError"></small>
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label booking-label">Contact Number</label>
+                                <input type="tel" class="form-control booking-input" name="contactNumber"
+                                    placeholder="Enter Contact Number">
+                                <small class="text-white" id="separatePhoneError"></small>
+                            </div>
+
+                            <div class="col-12 col-sm-6">
+                                <label class="form-label booking-label">Pet Name</label>
+                                <input type="text" class="form-control booking-input" name="petName"
+                                    placeholder="Enter Pet Name">
+                                <small class="text-white error-msg" id="separatePetNameError"></small>
+                            </div>
+
+                            <div class="col-12 col-sm-6">
+                                <label class="form-label booking-label">Pet Age</label>
+                                <input type="text" class="form-control booking-input" name="petAge"
+                                    placeholder="e.g. 3">
+                                <small class="text-white error-msg" id="separatePetAgeError"></small>
+                            </div>
+
+                            <!-- Breed -->
+                            <div class="col-12">
+                                <label class="form-label booking-label">Breed</label>
+                                <select class="form-select booking-input" name="breed">
+                                    <option value="">— Select Breed —</option>
+                                    <option>Beagle</option>
+                                    <option>Shih Tzu</option>
+                                    <option>Husky</option>
+                                    <option>Golden Retriever</option>
+                                    <option>Labrador</option>
+                                    <option>Pomeranian</option>
+                                    <option>Persian Cat</option>
+                                    <option>German Shepherd</option>
+                                    <option>Poodle</option>
+                                    <option>Maltese</option>
+                                    <option>Chow Chow</option>
+                                    <option>Lhasa Apso</option>
+                                    <option>Pug</option>
+                                    <option>Country Dog</option>
+                                    <option>Country Cat</option>
+                                    <option>Others</option>
+                                </select>
+
+                                <small class="text-white error-msg" id="separateBreedError"></small>
+
+                            </div>
+
+                            <div class="col-12 stepBreedHidden" id="separateBreedWrappers">
+                                <label class="form-label booking-label">Other Breed</label>
+                                <input type="text" class="form-control booking-input" name="otherBreed"
+                                    placeholder="Enter Your Breed Name" />
+                            </div>
+
+                            <!-- Separate Service -->
+                            <div class="col-12">
+                                <label class="form-label booking-label">Service</label>
+                                <input type="text" class="form-control booking-input" name="service"
+                                    placeholder="Service" readonly>
+                            </div>
+
+                            <!-- If Seperate Service then this dropdown appears -->
+                            <div class="col-12 seperateStepHidden" id="separateServiceWrappers">
+                                <label class="form-label booking-label">Select Separate Service</label>
+
+                                <select class="form-select booking-input" name="separateService">
+                                    <option value="">— Select Separate Service —</option>
+                                    <option>Premium Bath (Toy breed)-₹ 700 (Large breed)-₹ 900</option>
+                                    <option>Medicated Bath ₹ 800</option>
+                                    <option>Gentle Bath (Toy breed)-₹ 500 (Large breed)-₹650</option>
+                                    <option>Nail Clipping ₹ 210</option>
+                                    <option>Ear Cleaning ₹ 210</option>
+                                    <option>Full Body Hair Cut ₹ 850</option>
+                                    <option>De-Shedding ₹ 500</option>
+                                    <option>De-Matting (M) ₹ 500</option>
+                                    <option>De-Matting (L) ₹ 800</option>
+                                    <option>De-Matting (XL) ₹ 1,100</option>
+                                    <option>Hair Cut ₹ 999</option>
+                                </select>
+
+                            </div>
+
+                            <div class="col-12">
+                                <label class="form-label booking-label">
+                                    Appointment Date <span class="requiredStar">*</span>
+                                </label>
+
+                                <input type="date" class="form-control booking-input booking-date-input"
+                                    name="appointmentDate" id="appointmentDate" />
+
+                                <small class="text-white error-msg" id="separateAppointmentDateError"></small>
+                            </div>
+
+                            <div class="col-12">
+
+                                <label class="form-label booking-label">
+                                    Appointment Time <span class="requiredStar">*</span>
+                                </label>
+
+                                <div class="appointment-time-wrapper">
+
+                                    <!-- TIME INPUT -->
+                                    <input type="time" class="form-control booking-input booking-time-input"
+                                        name="appointmentTime" id="appointmentTime" />
+
+                                    <!-- AM PM TOGGLE -->
+                                    <div class="amPmToggle">
+
+                                        <input type="radio" class="btn-check" name="timeFormat" id="separateAmOption"
+                                            value="AM" checked>
+
+                                        <label class="btn amPmBtn" for="separateAmOption">
+                                            AM
+                                        </label>
+
+                                        <input type="radio" class="btn-check" name="timeFormat" id="separatePmOption"
+                                            value="PM">
+
+                                        <label class="btn amPmBtn" for="separatePmOption">
+                                            PM
+                                        </label>
+
+                                    </div>
+
+                                </div>
+
+                                <small class="text-white error-msg" id="separateAppointmentTimeError"></small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- FOOTER -->
+                    <div class="modal-footer border-0 bookingFooter justify-content-end">
+
+                        <button type="button" class="indexOrderBtn" id="separateBookNowBtn">
+                            <i class="fa-solid fa-calendar-check me-1"></i> Schedule Now
+                            
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Izi Confirm Modal -->
+        <div id="iziConfirmModal"></div>
+
+        <!-- jQuery -->
+        <script src="../static/vendor/jquery/jquery-3.7.0.min.js"></script>
+
+        <!-- iziToast -->
+        <script src="https://cdn.jsdelivr.net/npm/izitoast/dist/js/iziToast.min.js"></script>
+
+        <!-- iziModal -->
+        <script src="https://cdn.jsdelivr.net/npm/izimodal/js/iziModal.min.js"></script>
+
+        <!-- Bootstrap -->
+        <script src="../static/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+        <!-- FIRST load Swiper -->
+        <script src="../static/vendor/swiper/swiper-bundle.min.js"></script>
+
+        <!-- GSAP js -->
+        <script src="../static/vendor/gsap/gsap.min.js"></script>
+        <script src="../static/vendor/gsap/ScrollTrigger.min.js"></script>
+
+        <!-- Utils -->
+        <script src="../static/js/utils/alertAndModals.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/intro.js/minified/intro.min.js"></script>
+
+
+        <!-- ES Modules-->
+        <script type="module" src="../static/js/utils/functions.js"></script>
+        <script type="module" src="../static/js/landingPage/index.js"></script>
+        <script type="module" src="../static/js/landingPage/inquiry.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+        <script>
+            AOS.init({
+                duration: 800,
+                easing: "ease-in-out",
+                once: true
+            });
+        </script>
+
+
+
+</body>
+
+
+</html>
