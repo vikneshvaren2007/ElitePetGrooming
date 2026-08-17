@@ -30,89 +30,7 @@ def validate_required_fields(data, required_fields):
         return error_response(f"Missing required fields : {', '.join(missing)}", 400)
     return None
 
-def apply_date_filters(query, req, date_field = "addedTime"):
-    start_date = req.args.get('start_date')
-    end_date = req.args.get('end_date')
-    today = req.args.get('today', 'false').lower() == 'true'
 
-    if today:
-        start_of_day = datetime.now().replace(hour = 0, minute = 0, second = 0, microsecond = 0)
-        query = query.filter(**{f"{date_field}__gte" : start_of_day})
-
-    elif start_date and end_date:
-        start = datetime.strptime(start_date, '%Y-%m-%d')
-        end = datetime.strptime(end_date, '%Y-%m-%d') + timedelta(days=1)
-        query = query.filter(**{f"{date_field}__gte": start, f"{date_field}__lt": end})
-
-    return query
-
-
-def paginate_and_sort_query(query, req, columns_map, sortBy="addedTime"):
-    start = int(req.args.get('start', 0))
-    length = int(req.args.get('length', 10))
-    order_index = int(req.args.get('order[0][column]', 0))
-    order_dir = req.args.get('order[0][dir]', 'desc')
-
-    order_column = columns_map.get(order_index, sortBy)
-    if order_column:
-        order_by = f"-{order_column}" if order_dir == 'desc' else order_column
-        query = query.order_by(order_by)
-
-    total = query.count()
-    results = query.skip(start).limit(length)
-    return results, total
-
-def get_columns_map(*fields):
-    """
-    Usage: get_columns_map('id', 'user', 'name', ...)
-    """
-    return {i + 1: field for i, field in enumerate(fields)}
-    
-from werkzeug.exceptions import NotFound
-
-def get_instance_or_404(model, obj_id, model_name="Object"):
-    instance = model.objects(id=obj_id).first()
-    if not instance:
-        return error_response(f"{model_name} not found", 404)
-    return instance
-
-def serialize_instance(instance, exclude_fields=None, depth=1):
-    if not instance:
-        return None
-
-    exclude_fields = exclude_fields or []
-    data = {}
-
-    for field_name, field_type in getattr(instance, "_fields", {}).items():
-        if field_name in exclude_fields:
-            continue
-
-        value = getattr(instance, field_name)
-
-        try:
-            if isinstance(value, Document) and depth > 0:
-                data[field_name] = serialize_instance(value, exclude_fields=None, depth=depth - 1)
-
-            elif isinstance(value, list) and depth > 0:
-                # handle list of documents
-                data[field_name] = [
-                    serialize_instance(v, exclude_fields=None, depth=depth-1) if isinstance(v, Document) else v
-                    for v in value
-                ]
-
-            elif isinstance(value, datetime):
-                data[field_name] = value.strftime('%Y-%m-%d %H:%M:%S')
-
-            elif field_name == "id":
-                data[field_name] = str(value)
-
-            else:
-                data[field_name] = str(value) if not isinstance(value, (str, int, float, bool, type(None))) else value
-
-        except Exception as e:
-            data[field_name] = str(value)
-
-    return data
 
 def populate_instance(instance, data, exclude_fields=None):
     exclude_fields = exclude_fields or []
@@ -152,7 +70,7 @@ def inquiry_Order_Email_Html(inquiry):
         <!-- HEADER -->
         <div style="background:black; position:relative; padding:30px 20px; text-align:center;">
             <!-- LOGO -->
-            <img src="/static/img/appLogo/appLogo.png"
+            <img src="https://elitepetgrooming.onrender.com/static/img/appLogo/appLogo.png"
                  style="width:110px; margin-bottom:10px; position:relative; z-index:2;" />
 
             <!-- TITLE -->
@@ -259,7 +177,7 @@ def bookingOrderHtml(order):
             <!-- HEADER -->
             <div style="background:black; position:relative; padding:30px 20px; text-align:center;">
                 <!-- LOGO -->
-                <img src="/static/img/appLogo/appLogo.png"
+                <img src="https://elitepetgrooming.onrender.com/static/img/appLogo/appLogo.png"
                      style="width:110px; margin-bottom:10px; position:relative; z-index:2;" />
 
                 <!-- TITLE -->
